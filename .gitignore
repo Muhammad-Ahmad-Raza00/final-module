@@ -1,0 +1,20 @@
+# API keys — never commit this
+.env
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# Platform build output
+ios/Pods/
+android/.gradle/
+android/app/debug/
+android/app/profile/
